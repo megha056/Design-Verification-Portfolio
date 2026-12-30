@@ -82,8 +82,9 @@ begin
 #10 mult(5,6,result);
 $display($time,"total value=%d",result);
 end
-endmodule*/
-/*module tb();
+endmodule
+//task examples
+module tb();
 int result;
 task add(int a,b,output int j);
 if(a==0||b==0)
