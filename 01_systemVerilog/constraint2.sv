@@ -24,7 +24,7 @@ end
 endmodule
 
 //set memebership from an array
-/*class transaction;
+class transaction;
    randc bit[3:0]addr;
    bit[3:0]addr_address[]={1,2,4,7,8,9,10,11,12,14};
    constraint name{addr inside {addr_address};}
@@ -38,6 +38,6 @@ begin
 t1.randomize() with{addr>4;}
 $display("address=%0d",t1.addr);
 end
-endmodule*/
+endmodule
 
 
